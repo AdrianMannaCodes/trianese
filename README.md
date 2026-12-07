@@ -29,6 +29,7 @@ A living glossary of Trianese vocabulary and lore.
 | Roxabond | medium that could be packed in a barrel |
 | Lomp | wait |
 | Resone chiko | pink |
+| Gwunf | be a hooligan in a restroom/bathroom |
 
 ## Recent Terms
 
