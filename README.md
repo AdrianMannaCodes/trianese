@@ -89,10 +89,10 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Grink sounds like a GRIMACE: the face you make when something is gross.
 - **Glyph mnemonic:** ☽ is a crescent curled into a frown, a turned-down mouth.
 
-### Credune ⨀
+### Credune ⚞
 - **Meaning:** wear
 - **Word mnemonic:** Credune sounds like CREDIT-ing your outfit: you wear it with pride.
-- **Glyph mnemonic:** ⨀ is a round badge with a center dot, a medal or a button pinned on clothing.
+- **Glyph mnemonic:** ⚞ is three lines converging into one, like the stitched seams of a garment being worn.
 
 ### Woday 🜂
 - **Meaning:** hot / pink
@@ -129,25 +129,30 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Glomber sounds like GLOM-BIG, a huge glob of cube-shaped matter.
 - **Glyph mnemonic:** ⨁ is a circle with a cross inside, a cube-like block split into eight smaller squares.
 
-### Volxir ☽
+### Volxir ⚫
 - **Meaning:** black
 - **Word mnemonic:** Volxir sounds like VOLCANO-dark: a black, ash-covered mountain.
-- **Glyph mnemonic:** ☽ is a dark crescent, a shadowy shape like a moon hidden in the night.
+- **Glyph mnemonic:** ⚫ is a solid black disc, pure black with no light in it.
 
 ### Collen 🜁
 - **Meaning:** sea
 - **Word mnemonic:** Collen sounds like COLLIDE with waves, the sea crashing on shore.
 - **Glyph mnemonic:** 🜁 is a triangle with a bar on top, a wave crest curling above the water.
 
-## Recent Terms
+### Sicnorp ⚐
+- **Meaning:** IDK
+- **Word mnemonic:** Sicnorp sounds like SICK-NORP, a shrug of "sick, I don't know" when you have no answer.
+- **Glyph mnemonic:** ⚐ is a white flag on a pole, raised to signal you have no answer.
 
-- **gwipping**: crawl like a dog and speak gibberish during the trian. The gibberish is spoken as the following runes and glyphs:
+### Gwipping ⟁
+- **Meaning:** crawl like a dog and speak gibberish during the trian
+- **Word mnemonic:** Gwipping sounds like GWIP, a wobbly, squirming sound like a crawling creature.
+- **Glyph mnemonic:** ⟁ is a triangle with a bar beneath, a low body pressed to the floor.
+- **Speech sample:** the gibberish spoken while gwipping, shown as runes and glyphs:
 
   ```
   ᚦᛖᛟ ᛗᚨᛚᚲ 🜁🜃☿ ∴∇⊗ ᚱᚢᚾ ⚹⚷ ᛒᛖᚱ ⨀∮∑
   ```
-
-- **sicnorp**: IDK
 
 ## Spatial States & Transitions
 
