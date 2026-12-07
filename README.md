@@ -23,6 +23,7 @@ A living glossary of Trianese vocabulary and lore.
 | Lecburt | call promisely |
 | Nate | dog |
 | Grink | disgusting |
+| Credune | wear |
 
 ## Recent Terms
 
