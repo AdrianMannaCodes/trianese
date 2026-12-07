@@ -4,35 +4,35 @@ A living glossary of Trianese vocabulary and lore.
 
 ## Words
 
-| Word | Meaning |
-|---|---|
-| Plagopt | meh |
-| Kledos | wet |
-| Neld | strict movement required |
-| Teck | Texas |
-| Calfia | West USA |
-| Cardo | West Central USA |
-| Mouri | East Central USA |
-| Monta | Northwest USA |
-| Minoa | North Central USA |
-| Nork | Northeast USA |
-| Cand | Canada |
-| Mico | Central Mexico |
-| Fulj | good |
-| Desq | one and a half (1.5) |
-| Lecburt | call promisely |
-| Nate | dog |
-| Grink | disgusting |
-| Credune | wear |
-| Woday | hot / pink |
-| Bell | cat |
-| Roxabond | medium that could be packed in a barrel |
-| Lomp | wait |
-| Resone chiko | pink |
-| Gwunf | be a hooligan in a restroom/bathroom |
-| Glomber | a giant atom of the size of 8 Rubik cubes, which is 2 Rubiks x 2 Rubiks x 2 Rubiks |
-| Volxir | black |
-| Collen | sea |
+| Word | Glyph | Meaning |
+|---|---|---|
+| Plagopt | ᚠ⊕☿ | meh |
+| Kledos | ∴ᚳ⚸ | wet |
+| Neld | ⨀ᚾᛖ | strict movement required |
+| Teck | ᛏ🜂∇ | Texas |
+| Calfia | ⚹ᚲ⊗ | West USA |
+| Cardo | ᚳ⚶🜄 | West Central USA |
+| Mouri | ᛗ∮☉ | East Central USA |
+| Monta | ᛗ⚷∑ | Northwest USA |
+| Minoa | ᛁ🜃⊙ | North Central USA |
+| Nork | ᚾ⚹∴ | Northeast USA |
+| Cand | ᚲ∇🜁 | Canada |
+| Mico | ᛗ☿⨁ | Central Mexico |
+| Fulj | ᚠ⚵∞ | good |
+| Desq | ᛞ∫⊗ | one and a half (1.5) |
+| Lecburt | ᛚ🜔ᛒ | call promisely |
+| Nate | ᚾ⚶🜍 | dog |
+| Grink | ᚷ∴☽ | disgusting |
+| Credune | ᚲ⨀⚸ | wear |
+| Woday | ᚹ🜂⊕ | hot / pink |
+| Bell | ᛒ∮⚵ | cat |
+| Roxabond | ᚱ⊗🜄 | medium that could be packed in a barrel |
+| Lomp | ᛚ☉∑ | wait |
+| Resone chiko | ᚱ⚷🜃 | pink |
+| Gwunf | ᚷ∞⊙ | be a hooligan in a restroom/bathroom |
+| Glomber | ᚷ⨁∫ | a giant atom of the size of 8 Rubik cubes, which is 2 Rubiks x 2 Rubiks x 2 Rubiks |
+| Volxir | ᚹ☽⨀ | black |
+| Collen | ᚳ🜁∮ | sea |
 
 ## Recent Terms
 
