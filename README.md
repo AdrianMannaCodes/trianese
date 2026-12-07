@@ -30,6 +30,7 @@ A living glossary of Trianese vocabulary and lore.
 | Lomp | wait |
 | Resone chiko | pink |
 | Gwunf | be a hooligan in a restroom/bathroom |
+| Glomber | a giant atom of the size of 8 Rubik cubes, which is 2 Rubiks x 2 Rubiks x 2 Rubiks |
 
 ## Recent Terms
 
