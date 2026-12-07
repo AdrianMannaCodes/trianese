@@ -162,30 +162,74 @@ The topology has three spatial nodes:
 - **outside** (blue, bottom right)
 - **agside** (green, apex / top)
 
-### Transitions
+### Door ⚖
+- **Meaning:** a double-headed transition between inside and outside. Entering moves toward inside; exiting moves toward outside.
+- **Word mnemonic:** Door sounds like DOOR, the everyday word for a passage between two rooms.
+- **Glyph mnemonic:** ⚖ is a balance scale, weighing both ways: in toward inside, out toward outside.
 
-**Between inside and outside**
+### Jinter ᛇ
+- **Meaning:** transition from inside toward agside.
+- **Word mnemonic:** Jinter sounds like JINX-ENTER, a step that climbs you upward out of the house.
+- **Glyph mnemonic:** ᛇ is a single upright stroke with notches, a ladder rising toward the top.
 
-- **(door)**: a double-headed transition. Entering moves toward inside; exiting moves toward outside.
+### Yaver ♃
+- **Meaning:** transition from outside toward agside.
+- **Word mnemonic:** Yaver sounds like YA-VER, a lift upward like a rising wind.
+- **Glyph mnemonic:** ♃ is a crest with a hooked tail, a wave lifting toward the sky.
 
-**Between inside and agside**
+### Ploft ⚒
+- **Meaning:** transition from agside toward inside.
+- **Word mnemonic:** Ploft sounds like a PLOP falling down into the house.
+- **Glyph mnemonic:** ⚒ is a crossed hammer and pick, a worker driving downward into the floor.
 
-- **jinter**: transition toward agside.
-- **(ploft) / mable**: transitions from agside toward inside.
+### Mable 🜄
+- **Meaning:** transition from agside toward inside.
+- **Word mnemonic:** Mable sounds like a gentle MAY-BLE, a soft return to the inside.
+- **Glyph mnemonic:** 🜄 is a cup with a stroke, a vessel pouring its contents downward.
 
-**Between outside and agside**
+### Harg ᛉ
+- **Meaning:** transition from agside toward outside.
+- **Word mnemonic:** Harg sounds like HARBOR-G, a rough crossing back out to the open.
+- **Glyph mnemonic:** ᛉ is a branching rune with arms spread outward, reaching out from the center.
 
-- **yaver**: transition toward agside.
-- **(harg) / shoff**: transitions from agside toward outside.
+### Shoff ♆
+- **Meaning:** transition from agside toward outside.
+- **Word mnemonic:** Shoff sounds like SHOVE-OFF, a push away to the outside.
+- **Glyph mnemonic:** ♆ is a trident-like form with a cross, a thrust pointing outward.
 
 ## Compass & Directional Terms
 
-| Direction | Term |
-|---|---|
-| North | UWSK |
-| Northeast | OERK |
-| East | East |
-| Southeast | CRONST |
-| South | YEOUTH |
-| Southwest | BLEASK |
-| West | West |
+### UWSK ᛜ
+- **Meaning:** North
+- **Word mnemonic:** UWSK sounds like a wind whooshing up toward the top of the map.
+- **Glyph mnemonic:** ᛜ is a diamond with a point at the top, an arrow pointing north.
+
+### OERK ♈
+- **Meaning:** Northeast
+- **Word mnemonic:** OERK sounds like aork lifting its head toward the upper right.
+- **Glyph mnemonic:** ♈ has horns pointing upward and to the right, aimed at the northeast.
+
+### East ⚔
+- **Meaning:** East
+- **Word mnemonic:** East sounds like the English word, the direction where the sun rises.
+- **Glyph mnemonic:** ⚔ is a pair of crossed blades, a sword of morning light cutting east.
+
+### CRONST ᛟ
+- **Meaning:** Southeast
+- **Word mnemonic:** CRONST sounds like CRONE-ST, an old figure hobbling down and to the right.
+- **Glyph mnemonic:** ᛟ is a closed loop with a tail sweeping down and to the right, pointing southeast.
+
+### YEOUTH 🜍
+- **Meaning:** South
+- **Word mnemonic:** YEOUTH sounds like YOU-TH, a youth heading straight down the map.
+- **Glyph mnemonic:** 🜍 is a cross with a long downward stem, pointing straight south.
+
+### BLEASK ⚙
+- **Meaning:** Southwest
+- **Word mnemonic:** BLEASK sounds like BLEAK-ASK, a bleak wind blowing down and to the left.
+- **Glyph mnemonic:** ⚙ is a gear turning slowly, a mechanism driving toward the southwest.
+
+### West ♇
+- **Meaning:** West
+- **Word mnemonic:** West is the English word, the direction where the sun sets.
+- **Glyph mnemonic:** ♇ is a circle with a loop and a bar, a sunset sinking on the western horizon.
