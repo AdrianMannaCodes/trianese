@@ -36,7 +36,12 @@ A living glossary of Trianese vocabulary and lore.
 
 ## Recent Terms
 
-- **gwipping**: crawl like a dog and speak gibberish during the trian
+- **gwipping**: crawl like a dog and speak gibberish during the trian. The gibberish is spoken as the following runes and glyphs:
+
+  ```
+  ᚦᛖᛟ ᛗᚨᛚᚲ 🜁🜃☿ ∴∇⊗ ᚱᚢᚾ ⚹⚷ ᛒᛖᚱ ⨀∮∑
+  ```
+
 - **sicnorp**: IDK
 
 ## Spatial States & Transitions
