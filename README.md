@@ -26,6 +26,7 @@ A living glossary of Trianese vocabulary and lore.
 | Credune | wear |
 | Woday | hot / pink |
 | Bell | cat |
+| Roxabond | medium that could be packed in a barrel |
 
 ## Recent Terms
 
