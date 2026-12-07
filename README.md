@@ -28,3 +28,27 @@ A living glossary of Trianese vocabulary and lore.
 
 - **gwipping**: crawl like a dog and speak gibberish during the trian
 - **sicnorp**: IDK
+
+## Spatial States & Transitions
+
+The topology has three spatial nodes:
+
+- **inside** (red, bottom left)
+- **outside** (blue, bottom right)
+- **agside** (green, apex / top)
+
+### Transitions
+
+**Between inside and outside**
+
+- **(door)**: a double-headed transition. Entering moves toward inside; exiting moves toward outside.
+
+**Between inside and agside**
+
+- **jinter**: transition toward agside.
+- **(ploft) / mable**: transitions from agside toward inside.
+
+**Between outside and agside**
+
+- **yaver**: transition toward agside.
+- **(harg) / shoff**: transitions from agside toward outside.
