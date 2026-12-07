@@ -44,6 +44,11 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Fulj sounds like FULL, something full of good things.
 - **Glyph mnemonic:** ⚵ is a cross with an extended top, a full cup raised as a toast.
 
+### Garatsu betta ᚬ
+- **Meaning:** brown
+- **Word mnemonic:** Garatsu betta sounds like GAR-ah-tsoo BEH-tah, the rough bark of a tree, dry and earthy.
+- **Glyph mnemonic:** ᚬ is a thick trunk with a bulge at its middle, a log of bark and soil stacked on the ground.
+
 ### Gleegh ᛝ
 - **Meaning:** high perks
 - **Word mnemonic:** Gleegh sounds like GLEE plus HIGH: a bright joy that comes from high perks.
