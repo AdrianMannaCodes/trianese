@@ -60,9 +60,9 @@ A living glossary of Trianese vocabulary and lore.
 - **Glyph mnemonic:** ☽ is a crescent curled into a frown, a turned-down mouth.
 
 ### Gwipping ⟁
-- **Meaning:** crawl like a dog and speak gibberish during the trian
-- **Word mnemonic:** Gwipping sounds like GWIP, a wobbly, squirming sound like a crawling creature.
-- **Glyph mnemonic:** ⟁ is a triangle with a bar beneath, a low body pressed to the floor.
+- **Meaning:** sitting, done during the trian
+- **Word mnemonic:** Gwipping sounds like GWIP, a soft settling sound as you lower yourself to sit.
+- **Glyph mnemonic:** ⟁ is a triangle with a bar beneath, a body folded down with its base resting on the floor.
 - **Speech sample:** the gibberish spoken while gwipping, shown as runes and glyphs:
 
   ```
@@ -110,9 +110,9 @@ A living glossary of Trianese vocabulary and lore.
 - **Glyph mnemonic:** ᛗ has two peaks with a valley between, a moor rising in two directions.
 
 ### Nate ⚶
-- **Meaning:** dog
-- **Word mnemonic:** Nate sounds like NAT, a friendly name, the dog who is your buddy.
-- **Glyph mnemonic:** ⚶ is a small cross with a loop below, a dog's head with floppy ears and a tail.
+- **Meaning:** trainees
+- **Word mnemonic:** Nate sounds like NAT, a friendly name, the trainee standing in the line.
+- **Glyph mnemonic:** ⚶ is a small cross with a loop below, a trainee's head and shoulders standing upright in a row.
 
 ### Neld ⨀
 - **Meaning:** strict movement required
