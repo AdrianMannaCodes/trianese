@@ -28,6 +28,7 @@ A living glossary of Trianese vocabulary and lore.
 | Bell | cat |
 | Roxabond | medium that could be packed in a barrel |
 | Lomp | wait |
+| Resone chiko | pink |
 
 ## Recent Terms
 
