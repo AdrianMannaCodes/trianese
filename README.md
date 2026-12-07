@@ -154,6 +154,11 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Teck has a TECH-y, big-state bravado, like a Texas tech boom.
 - **Glyph mnemonic:** ᛏ is an arrow pointing upward, a bold rising boom like a tech surge.
 
+### Utane uta ᛊ
+- **Meaning:** purple
+- **Word mnemonic:** Utane uta sounds like OO-tah-neh OO-tah, a deep plum hue that ripples like a sunset bruise.
+- **Glyph mnemonic:** ᛊ is a zigzag S-stroke, a twilight ripple of color folding back on itself.
+
 ### Volxir ⚫
 - **Meaning:** black
 - **Word mnemonic:** Volxir sounds like VOLCANO-dark: a black, ash-covered mountain.
