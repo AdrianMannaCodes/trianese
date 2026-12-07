@@ -25,6 +25,7 @@ A living glossary of Trianese vocabulary and lore.
 | Grink | disgusting |
 | Credune | wear |
 | Woday | hot / pink |
+| Bell | cat |
 
 ## Recent Terms
 
