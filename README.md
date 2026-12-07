@@ -22,6 +22,7 @@ A living glossary of Trianese vocabulary and lore.
 | Desq | one and a half (1.5) |
 | Lecburt | call promisely |
 | Nate | dog |
+| Grink | disgusting |
 
 ## Recent Terms
 
