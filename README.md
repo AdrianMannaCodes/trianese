@@ -58,3 +58,15 @@ The topology has three spatial nodes:
 
 - **yaver**: transition toward agside.
 - **(harg) / shoff**: transitions from agside toward outside.
+
+## Compass & Directional Terms
+
+| Direction | Term |
+|---|---|
+| North | UWSK |
+| Northeast | OERK |
+| East | East |
+| Southeast | CRONST |
+| South | YEOUTH |
+| Southwest | BLEASK |
+| West | West |
