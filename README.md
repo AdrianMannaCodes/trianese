@@ -154,6 +154,11 @@ A living glossary of Trianese vocabulary and lore.
   ᚦᛖᛟ ᛗᚨᛚᚲ 🜁🜃☿ ∴∇⊗ ᚱᚢᚾ ⚹⚷ ᛒᛖᚱ ⨀∮∑
   ```
 
+### Gleegh ᛝ
+- **Meaning:** high perks
+- **Word mnemonic:** Gleegh sounds like GLEE plus HIGH: a bright joy that comes from high perks.
+- **Glyph mnemonic:** ᛝ is a diamond with a tail hanging below, a seed of reward that rises to a peak and drops its gift downward.
+
 ## Spatial States & Transitions
 
 The topology has three spatial nodes:
