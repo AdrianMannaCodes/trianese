@@ -84,6 +84,11 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Kledos sounds like a kettle dripping: KLED, the splash of wetness.
 - **Glyph mnemonic:** ⚸ looks like a drop hanging from a line, a single drip falling.
 
+### Kolasi ᛃ
+- **Meaning:** red
+- **Word mnemonic:** Kolasi sounds like KOH-lah-see, like COLA, a fizzy red soda can.
+- **Glyph mnemonic:** ᛃ is two angled strokes crossing at a point, like the licking tongues of a red flame.
+
 ### Kurite neko ᚹ
 - **Meaning:** green
 - **Word mnemonic:** Kurite neko sounds like CURE-ite NEH-ko, a cool, fresh color like new leaves after rain.
