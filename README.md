@@ -19,6 +19,7 @@ A living glossary of Trianese vocabulary and lore.
 | Cand | Canada |
 | Mico | Central Mexico |
 | Fulj | good |
+| Desq | one and a half (1.5) |
 
 ## Recent Terms
 
