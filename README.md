@@ -20,6 +20,7 @@ A living glossary of Trianese vocabulary and lore.
 | Mico | Central Mexico |
 | Fulj | good |
 | Desq | one and a half (1.5) |
+| Lecburt | call promisely |
 
 ## Recent Terms
 
