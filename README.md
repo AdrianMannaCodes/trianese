@@ -24,6 +24,7 @@ A living glossary of Trianese vocabulary and lore.
 | Nate | dog |
 | Grink | disgusting |
 | Credune | wear |
+| Woday | hot / pink |
 
 ## Recent Terms
 
