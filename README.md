@@ -79,6 +79,11 @@ A living glossary of Trianese vocabulary and lore.
 - **Word mnemonic:** Kledos sounds like a kettle dripping: KLED, the splash of wetness.
 - **Glyph mnemonic:** ⚸ looks like a drop hanging from a line, a single drip falling.
 
+### Kurite neko ᚹ
+- **Meaning:** green
+- **Word mnemonic:** Kurite neko sounds like CURE-ite NEH-ko, a cool, fresh color like new leaves after rain.
+- **Glyph mnemonic:** ᚹ is a tall stroke with a pennant-like branch angling off the top, a young shoot unfurling its first leaf.
+
 ### Lecburt 🜔
 - **Meaning:** call promisely
 - **Word mnemonic:** Lecburt sounds like LECTURE with a promise: a call you can count on.
